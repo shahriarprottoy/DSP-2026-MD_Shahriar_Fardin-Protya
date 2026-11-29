@@ -1,0 +1,4 @@
+Stage,EdgePixels,Precision_pct,Recall_pct,F1
+No processing,32997,11,89.4,0.196
+Denoised,3691,80.6,80.6,0.806
+Denoised + enhanced (full pipeline),3639,80.3,79.3,0.798
